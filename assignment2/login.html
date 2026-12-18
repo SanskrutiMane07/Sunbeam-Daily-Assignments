@@ -63,22 +63,23 @@
             <h4>Please login to your account</h4>
         </div>
 
-        <form>
+        <form >
             <div>
                 <label for="username" style="font-size: 16px;color: #181616;font-weight: bold;">Email address </label>
             </div>
-            <input type="text" id="username" name="username" required placeholder="Enter your email">
+            <input type="email" id="username" name="username" required placeholder="Enter your email">
        <br></br>
             <div>
                 <label for="password" style="font-size: 16px;color: #181616;font-weight: bold;">Password</label>
             </div>
             <input type="password" id="password" name="password" required placeholder="Enter your password">
             <br><br>
-                <button type="submit" class="submit-button">Login</button>
+                <button type="button" class="submit-button" id="loginBtn">Login</button>
             <h4 style="color: #302d2d;text-align: center;">Don't have an account?<a href="./register.html">register</a></h4>    
             
         </form>
     </div>
+    <script src="login.js"></script>
 </body>
 
 </html>
