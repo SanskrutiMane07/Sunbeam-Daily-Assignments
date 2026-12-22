@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: rgb(89, 123, 136);
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    .container {
+      background-color: white;
+      max-width: 720px;
+      margin: 0 auto;
+      border-radius: 10px;
+      padding: 28px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 0;
+    }
+
+    .sec1 {
+      display: flex;
+      gap: 12px;
+      margin: 24px 0;
+    }
+
+    .todoinput {
+      flex: 1;
+      padding: 14px 16px;
+      border-radius: 5px;
+      border: 1px solid #cbd5e1;
+      font-size: 16px;
+    }
+
+    .taskbtn {
+      padding: 14px 20px;
+      border-radius: 5px;
+      border: none;
+      background-color: rgb(168, 100, 231);
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .sec2 {
+      display: flex;
+      gap: 16px;
+      margin: 20px 0;
+    }
+
+    .label1,
+    .label2 {
+      border-radius: 5px;
+      padding: 10px 16px;
+      font-weight: 600;
+    }
+
+    .label1 {
+      background-color: rgb(184, 218, 231);
+      color: blue;
+    }
+
+    .label2 {
+      background-color: rgb(98, 219, 134);
+      color: black;
+    }
+
+    .todolist {
+      list-style: none;
+      padding: 0;
+      margin: 24px 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .listitem {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+    }
+    .listitem label {
+      flex: 1;
+      cursor: pointer;
+    }
+
+    .listitem.completed label {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+
+    .delete-btn {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>
+            To-Do List
+        </h1>
+        <div class="sec1">
+            <input type="text" class="todoinput" id ="todoinput" placeholder="Enter task...">
+            <button id="task" class="taskbtn" onclick="addTask()">+Add Task</button>
+        </div>
+        <div class="sec2">
+            <label id="total" class="label1">Total Tasks:0</label>
+            <label id="complete" class="label2">Completed:0</label>
+
+        </div>
+        <div>
+            <ul class="todolist" id="todolist"> </ul>
+        </div>
+    </div>
+    <script src="./todo.js"></script>
+</body>
+
+</html>
